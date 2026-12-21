@@ -1,4 +1,4 @@
-# IYA-EKO FOODS STORE
+# CHAMS MULTI FOODS.COM
 
 Your One-Stop Shop for Quality Food in Ado-Ekiti, Nigeria.
 
@@ -30,7 +30,7 @@ Eat Well, Live Well.
 - Email: femioloye18@gmail.com, hafusatifeoluwa@gmail.com
 
 ## Live Website
-https://olayinka-png.github.io/iya-eko-foods-store/
+https://olayinka-png.github.io/CHAMS MULTI FOODS.COM/
 
 ---
 CHAMS MULTI FOODS.COM
